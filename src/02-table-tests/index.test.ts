@@ -11,7 +11,10 @@ const testCases = [
 ];
 
 describe('simpleCalculator', () => {
-  it.each(testCases)('$a $action $b = $expected', ({ a, action, b, expected }) => {
-    expect(simpleCalculator({ a, action, b })).toBe(expected)
-  })
+  it.each(testCases)(
+    '$a $action $b = $expected',
+    ({ a, action, b, expected }) => {
+      expect(simpleCalculator({ a, action, b })).toBe(expected);
+    },
+  );
 });
